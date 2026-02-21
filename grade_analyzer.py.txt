@@ -7,6 +7,8 @@ def process_scores(students):
         averages[name] = avg
     return averages
 
+
+
 def classify_grades(averages):
     """Assigns letter grades based on internal thresholds."""
     # Local grading thresholds
